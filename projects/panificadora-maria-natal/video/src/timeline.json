@@ -1,0 +1,60 @@
+{
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "duration": 1260,
+  "bpm": 120,
+  "marks": {
+    "cutToSnow": 60,
+    "starWipe": [180, 216],
+    "pin": [186, 224],
+    "treeWipe": [390, 426],
+    "ovenDoor": [446, 482],
+    "trayOut": [480, 540],
+    "bands": [596, 616],
+    "parade": [600, 780],
+    "wreath": [780, 900],
+    "bow": 906,
+    "candle": 936,
+    "lockup": [1000, 1080],
+    "bell": 1080
+  },
+  "lines": [
+    { "text": "Aqui, neve é farinha.", "in": 78, "out": 176, "y": 168 },
+    { "text": "Natal é pão quente na mesa.", "in": 488, "out": 588, "y": 132 }
+  ],
+  "stamps": [
+    { "shape": "star", "f": 240, "cut": [360, 370], "slot": [1470, 330] },
+    { "shape": "tree", "f": 270, "cut": [690, 370], "slot": [1660, 330] },
+    { "shape": "bell", "f": 300, "cut": [1020, 370], "slot": [1470, 540] },
+    { "shape": "man", "f": 315, "cut": [360, 700], "slot": [1660, 540] },
+    { "shape": "heart", "f": 330, "cut": [690, 700], "slot": [1470, 750] },
+    { "shape": "star", "f": 345, "cut": [1020, 700], "slot": [1660, 750] }
+  ],
+  "lanes": {
+    "A": { "y": 330, "scale": 0.85, "v": -520, "period": 2400 },
+    "B": { "y": 745, "scale": 1.05, "v": 700, "period": 2400 },
+    "F": { "y": 560, "scale": 2.3, "v": -1700, "period": 3900 }
+  },
+  "items": [
+    { "lane": "A", "kind": "panettone", "x0": 0 },
+    { "lane": "A", "kind": "cookie:star", "x0": 400 },
+    { "lane": "A", "kind": "loaf", "x0": 800 },
+    { "lane": "A", "kind": "ring", "x0": 1200 },
+    { "lane": "A", "kind": "cookie:bell", "x0": 1600 },
+    { "lane": "A", "kind": "rabanada", "x0": 2000 },
+    { "lane": "B", "kind": "sonho", "x0": 150 },
+    { "lane": "B", "kind": "cookie:tree", "x0": 550 },
+    { "lane": "B", "kind": "panettone", "x0": 950 },
+    { "lane": "B", "kind": "cookie:man", "x0": 1350 },
+    { "lane": "B", "kind": "loaf", "x0": 1750 },
+    { "lane": "B", "kind": "cookie:heart", "x0": 2150 }
+  ],
+  "ringOrder": [0, 7, 2, 9, 4, 11, 1, 8, 3, 10, 5, 6],
+  "foreground": [
+    { "kind": "panettone", "x0": 400 },
+    { "kind": "loaf", "x0": 1500 },
+    { "kind": "ring", "x0": 2500 },
+    { "kind": "cookie:star", "x0": 3400 }
+  ]
+}
