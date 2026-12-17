@@ -4,6 +4,9 @@ import {Defs} from './art';
 import {Line} from './common';
 import {FPS, H, TL, W} from './lib';
 import {Film} from './film';
+import {Test3D} from './v2/test';
+import {Film2} from './v2/Film2';
+import tl2 from './v2/tl2.json';
 
 const useFonts = () => {
 	const [handle] = useState(() => delayRender('fontes'));
@@ -37,6 +40,8 @@ const Main: React.FC<{withAudio: boolean}> = ({withAudio}) => {
 
 export const RemotionRoot: React.FC = () => (
 	<>
+		<Composition id="Test3D" component={Test3D} durationInFrames={60} fps={60} width={1080} height={1920} />
+		<Composition id="NatalMaria" component={Film2} durationInFrames={tl2.duration} fps={60} width={1080} height={1920} defaultProps={{withAudio: false}} />
 		<Composition id="Natal" component={Main} durationInFrames={TL.duration} fps={FPS} width={W} height={H} defaultProps={{withAudio: true}} />
 		<Composition id="NatalMudo" component={Main} durationInFrames={TL.duration} fps={FPS} width={W} height={H} defaultProps={{withAudio: false}} />
 	</>

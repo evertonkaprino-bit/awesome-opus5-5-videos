@@ -8,6 +8,20 @@ Segue a direção do skill [Cinetic Studio](https://github.com/Leonxlnx/cinetic)
 - `producao.md` — decisões de direção, linha do tempo e checagens
 - `video/` — projeto que gera tudo por código
 
+## v2 — Maria — Padaria e Café (vertical 1080×1920, 18,5 s, com locução)
+
+Segunda versão, feita a partir do material enviado pelo dono: filmagem da fachada, logotipos reais em 3D, locução em português e elementos de Natal.
+
+- `maria_padaria_cafe_natal_1080x1920.mp4` — vídeo final (H.264 + AAC, −14,1 LUFS)
+- `maria_padaria_cafe_quadros.png` — folha de contato
+- `roteiro_maria_padaria_cafe.md` — roteiro, locução, técnica e checagens
+- `video/src/v2/` — cenas, legenda, logotipo 3D e `tl2.json` (fonte única de tempo); composição `NatalMaria` em `video/src/Root.tsx`
+- `video/audio/make_audio2.py` — trilha + mixagem com locução e ducking
+
+---
+
+# v1 — conceito
+
 ## Ideia
 
 > **"Aqui, neve é farinha."** A mesma chuva de partículas começa como farinha na peneira e, no corte, vira neve na vitrine.
